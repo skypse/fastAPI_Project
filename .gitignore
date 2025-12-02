@@ -1,0 +1,7 @@
+# ambiente virtual
+.venv/
+.venv/
+.env/
+
+# arquivos de configuração do vscode
+.vscode/
