@@ -5,3 +5,4 @@
 
 # arquivos de configuração do vscode
 .vscode/
+__pycache__/
